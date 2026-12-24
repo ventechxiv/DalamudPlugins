@@ -139,6 +139,33 @@
   },
   {
     "Author": "ventechxiv",
+    "Name": "KittyKart",
+    "InternalName": "KittyKart",
+    "AssemblyVersion": "0.3.0.0",
+    "Punchline": "A grocery list for crafters. Tell the kitty what you want to make!",
+    "Description": "Write down what you want to craft. KittyKart works out the ingredients, tells you where to get each one, has GatherBuddy Reborn buy, gather, fish and craft what it can, and takes you to the monsters that drop the rest.\n\nShare a list with friends and watch everything come in live.\n\nNeeds the GatherBuddy Reborn and vnavmesh plugins. Buying from vendors also needs Allagan Tools, and fishing needs AutoHook.\n\nCommands (/kk works too):\n/kittykart - open or close the kart\n/kittykart go - go shopping\n/kittykart stop - stop everything\n/kittykart join <code> - join a shared list\n/kittykart changelog - what's new",
+    "Changelog": "0.3.0.0: Keep several named lists and switch between them, with progress saved. Save what's left when you leave a shared list.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/ventechxiv/KittyKart",
+    "Tags": [
+      "crafting",
+      "gathering",
+      "fishing",
+      "shopping list",
+      "cat",
+      "cute"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadPriority": 0,
+    "IsTestingExclusive": false,
+    "AcceptsFeedback": true,
+    "LastUpdate": 1797995548,
+    "DownloadLinkInstall": "https://github.com/ventechxiv/KittyKart/releases/download/v0.3.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/ventechxiv/KittyKart/releases/download/v0.3.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/ventechxiv/KittyKart/releases/download/v0.3.0.0/latest.zip"
+  },
+  {
+    "Author": "ventechxiv",
     "Name": "KittyList",
     "InternalName": "KittyList",
     "AssemblyVersion": "1.5.0.0",
@@ -223,8 +250,8 @@
     "Author": "ventechxiv",
     "Name": "Wardrobe",
     "InternalName": "Wardrobe",
-    "AssemblyVersion": "1.1.0.0",
-    "TestingAssemblyVersion": "1.1.0.0",
+    "AssemblyVersion": "1.2.0.0",
+    "TestingAssemblyVersion": "1.2.0.0",
     "Punchline": "An intelligent mod library and visual wardrobe.",
     "Description": "Organises your Penumbra mod library into categories automatically, shows what each mod changes in game, sorts out conflicts with Smart Priority, manages outfits with Glamourer, and can show a gear mod on a different item.\n\nRequires Penumbra. Glamourer is optional (outfits and wearing items). Customize+ and Simple Heels are optional (body scaling and heels in outfits).\n\nCommands:\n/wardrobe - open the main window\n/outfits - open the Outfits tab",
     "ApplicableVersion": "any",
@@ -240,9 +267,9 @@
     "LoadPriority": 0,
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "LastUpdate": 1797991922,
-    "DownloadLinkInstall": "https://github.com/ventechxiv/Wardrobe/releases/download/v1.1.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/ventechxiv/Wardrobe/releases/download/v1.1.0.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/ventechxiv/Wardrobe/releases/download/v1.1.0.0/latest.zip"
+    "LastUpdate": 1798076915,
+    "DownloadLinkInstall": "https://github.com/ventechxiv/Wardrobe/releases/download/v1.2.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/ventechxiv/Wardrobe/releases/download/v1.2.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/ventechxiv/Wardrobe/releases/download/v1.2.0.0/latest.zip"
   }
 ]
