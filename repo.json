@@ -141,10 +141,10 @@
     "Author": "ventechxiv",
     "Name": "KittyKart",
     "InternalName": "KittyKart",
-    "AssemblyVersion": "0.3.0.0",
+    "AssemblyVersion": "0.3.1.0",
     "Punchline": "A grocery list for crafters. Tell the kitty what you want to make!",
     "Description": "Write down what you want to craft. KittyKart works out the ingredients, tells you where to get each one, has GatherBuddy Reborn buy, gather, fish and craft what it can, and takes you to the monsters that drop the rest.\n\nShare a list with friends and watch everything come in live.\n\nNeeds the GatherBuddy Reborn and vnavmesh plugins. Buying from vendors also needs Allagan Tools, and fishing needs AutoHook.\n\nCommands (/kk works too):\n/kittykart - open or close the kart\n/kittykart go - go shopping\n/kittykart stop - stop everything\n/kittykart join <code> - join a shared list\n/kittykart changelog - what's new",
-    "Changelog": "0.3.0.0: Keep several named lists and switch between them, with progress saved. Save what's left when you leave a shared list.",
+    "Changelog": "0.3.1.0: Shared list fixes. No more hunting for things just bought, no collecting again what a crafter uses up, and leaving works offline too.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ventechxiv/KittyKart",
     "Tags": [
@@ -159,10 +159,10 @@
     "LoadPriority": 0,
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "LastUpdate": 1797995548,
-    "DownloadLinkInstall": "https://github.com/ventechxiv/KittyKart/releases/download/v0.3.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/ventechxiv/KittyKart/releases/download/v0.3.0.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/ventechxiv/KittyKart/releases/download/v0.3.0.0/latest.zip"
+    "LastUpdate": 1798738793,
+    "DownloadLinkInstall": "https://github.com/ventechxiv/KittyKart/releases/download/v0.3.1.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/ventechxiv/KittyKart/releases/download/v0.3.1.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/ventechxiv/KittyKart/releases/download/v0.3.1.0/latest.zip"
   },
   {
     "Author": "ventechxiv",
@@ -194,11 +194,11 @@
     "Author": "ventechxiv",
     "Name": "LootKitty",
     "InternalName": "LootKitty",
-    "AssemblyVersion": "0.5.0.0",
-    "TestingAssemblyVersion": "0.5.0.0",
+    "AssemblyVersion": "0.5.1.0",
+    "TestingAssemblyVersion": "0.5.1.0",
     "Punchline": "Find treasure. Make gil.",
     "Description": "Treasure map nights with your party. TESTING BUILD.\n\nWorks now: a shared map queue that fills itself (your deciphered map and its exact spot are read when you open it), queue modes, Kitty Express (the nearest unlocked aetheryte and a one-click teleport, then the map flag), party sessions (start a session in a party and party members with LootKitty join automatically), and Lost Kitty: who is at the treasure, who is on the way and who took a wrong turn, with reminders from the host. Door Democracy: vote on treasure dungeon doors with a shared timer and six voting modes (you still open the door yourself), with Lucky and Unlucky Kitty awards. Profit Tracker: the loot and gil you receive at treasure maps are recorded by themselves, plus what Kitty Express teleports actually cost; optional Universalis market prices; profit per player, map and hour. Leaderboards (session, week, month, all time) and a recap to paste into Discord.\n\nA compact overlay shows what matters right now (travel, treasure, door vote, rewards), and optional chat notices tell you when the next map is up or everyone has arrived.\n\nMultiplayer uses the LootKitty relay (a Cloudflare server). Nothing is sent until you accept a one-time notice; it can be turned off in Settings.\n\nNever moves, fights, digs, opens doors or rolls loot for you. Teleports only when you click.\n\nCommands:\n/lootkitty or /lk - open the main window\n/lk overlay - show or hide the compact overlay\n/lk debug - developer window",
-    "Changelog": "Compact overlay (/lk overlay): shows travel, the treasure, the door vote or a map's rewards depending on what is happening; movable, lockable, hides in cutscenes and other duties. Chat notices go through one quiet queue (arrivals, loot per map, votes). Privacy summary with Stop sharing everything and Delete session history. Universalis backs off when busy; errors in one game event no longer stop the others.",
+    "Changelog": "Connection fixes. Players can join a session however long it has been running. Changes made while disconnected all arrive after reconnecting (a big batch takes a few seconds). A connection that stops answering is noticed within about 75 seconds and made again. Stop sharing everything now leaves the party session and really does continue your session on this PC; if you were host, the next player takes over. To rejoin, end that session and use the code. Fixed: a host losing the connection just as a session started could lose the map queue.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ventechxiv/LootKitty",
     "Tags": [
@@ -213,10 +213,10 @@
     "LoadPriority": 0,
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "LastUpdate": 1796610343,
-    "DownloadLinkInstall": "https://github.com/ventechxiv/LootKitty/releases/download/v0.5.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/ventechxiv/LootKitty/releases/download/v0.5.0.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/ventechxiv/LootKitty/releases/download/v0.5.0.0/latest.zip"
+    "LastUpdate": 1798738851,
+    "DownloadLinkInstall": "https://github.com/ventechxiv/LootKitty/releases/download/v0.5.1.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/ventechxiv/LootKitty/releases/download/v0.5.1.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/ventechxiv/LootKitty/releases/download/v0.5.1.0/latest.zip"
   },
   {
     "Author": "ventechxiv",
