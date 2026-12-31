@@ -275,10 +275,10 @@
     "Author": "ventechxiv",
     "Name": "Purrtrait",
     "InternalName": "Purrtrait",
-    "AssemblyVersion": "0.1.0.0",
+    "AssemblyVersion": "0.1.1.0",
     "Punchline": "Your portrait always works, on every job.",
     "Description": "Change jobs and Purrtrait puts on the glamour plate your portrait was taken in, so the portrait is never reset for not matching your look.\n\nIt works out which plate belongs to which portrait by itself and links it to the gear set for you.\n\nThe window lists every gear set with a portrait and says in plain words whether it will work. If a portrait no longer fits any plate, one button saves it again in the look you are wearing.\n\nCommands:\n/purrtrait - open the window\n/purrtrait fix - put the right plate on now\n/purrtrait links - link every gear set to the plate its portrait needs\n/purrtrait on | off | changelog",
-    "Changelog": "0.1.0.0: First release.",
+    "Changelog": "0.1.1.0: Portraits the server forgot are sent again, so the default one no longer shows in duties. Weapons or hats hidden by another plugin no longer cause a false mismatch. Clearer messages and safer automatic saving.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ventechxiv/Purrtrait",
     "Tags": [
@@ -291,10 +291,10 @@
     "LoadPriority": 0,
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "LastUpdate": 1798648677,
-    "DownloadLinkInstall": "https://github.com/ventechxiv/Purrtrait/releases/download/v0.1.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/ventechxiv/Purrtrait/releases/download/v0.1.0.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/ventechxiv/Purrtrait/releases/download/v0.1.0.0/latest.zip"
+    "LastUpdate": 1798737403,
+    "DownloadLinkInstall": "https://github.com/ventechxiv/Purrtrait/releases/download/v0.1.1.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/ventechxiv/Purrtrait/releases/download/v0.1.1.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/ventechxiv/Purrtrait/releases/download/v0.1.1.0/latest.zip"
   },
   {
     "Author": "ventechxiv",
