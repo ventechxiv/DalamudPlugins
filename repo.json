@@ -31,11 +31,11 @@
         "Author":  "ventechxiv",
         "Name":  "KittyCast",
         "InternalName":  "Cinema",
-        "AssemblyVersion":  "1.0.0.0",
-        "TestingAssemblyVersion":  "1.0.0.0",
+        "AssemblyVersion":  "1.0.0.1",
+        "TestingAssemblyVersion":  "1.0.0.1",
         "Punchline":  "Share your screen into FFXIV and watch together.",
         "Description":  "KittyCast (formerly Cinema) is an in-game screen sharing and watch-party plugin.\n\nCapture a monitor or window you pick (with sound if you choose), show it on screens you place in the world, and broadcast it to friends who watch inside their own game. Capture and broadcasting never start on their own: you choose the source and confirm every time.\n\nWatching needs a room code or an invite from the person broadcasting (paste it on Home). Broadcasting can run through your own PC (Settings -\u003e Going live -\u003e Host from this PC: one button and a Windows question, no server knowledge needed), from your PC through playit.gg, or through an online, rented or own LiveKit server. Hosting straight from your own PC shares your home IP address with the people you invite.\n\nA small companion process (Cinema.Capture) does the capturing and streaming outside the game process.\n\nCommands:\n/kittycast - main window (/cinema still works)\n/kittycast player - media player for the app you share\n/kittycast stop - stop capturing immediately\nCtrl+Shift+F12 - emergency stop, works even when the game is not focused",
-        "Changelog":  "1.0.0.0: Simpler Settings, one Share with friends button, one-press hosting setup, and a fix for PCs that were asked about the Windows firewall at every start. Open /kittycast changelog for everything.",
+        "Changelog":  "1.0.0.1: Fixes: in Sound only, unticking the microphone always turns it off; restarted apps get their sound back; graphics card trouble no longer ends a broadcast; hosting recovers better. Open /kittycast changelog for everything.",
         "ApplicableVersion":  "any",
         "RepoUrl":  "https://github.com/ventechxiv/Cinema",
         "Tags":  [
@@ -51,10 +51,10 @@
         "LoadPriority":  0,
         "IsTestingExclusive":  false,
         "AcceptsFeedback":  true,
-        "LastUpdate":  1798917109,
-        "DownloadLinkInstall":  "https://github.com/ventechxiv/Cinema/releases/download/v1.0.0.0/latest.zip",
-        "DownloadLinkUpdate":  "https://github.com/ventechxiv/Cinema/releases/download/v1.0.0.0/latest.zip",
-        "DownloadLinkTesting":  "https://github.com/ventechxiv/Cinema/releases/download/v1.0.0.0/latest.zip"
+        "LastUpdate":  1798919067,
+        "DownloadLinkInstall":  "https://github.com/ventechxiv/Cinema/releases/download/v1.0.0.1/latest.zip",
+        "DownloadLinkUpdate":  "https://github.com/ventechxiv/Cinema/releases/download/v1.0.0.1/latest.zip",
+        "DownloadLinkTesting":  "https://github.com/ventechxiv/Cinema/releases/download/v1.0.0.1/latest.zip"
     },
     {
         "Author":  "ventechxiv",
